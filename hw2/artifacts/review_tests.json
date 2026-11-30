@@ -1,0 +1,30 @@
+{
+  "passed": 25,
+  "checks": [
+    "original test cell 9 unchanged",
+    "original test cell 13 unchanged",
+    "original test cell 18 unchanged",
+    "original test cell 23 unchanged",
+    "original test cell 41 unchanged",
+    "original test cell 45 unchanged",
+    "original function signatures unchanged",
+    "teacher cell IDs retained",
+    "empty IoU both axes",
+    "zero area IoU finite",
+    "touching boxes have zero IoU",
+    "500 IoU comparisons with scalar geometry",
+    "alternative unused GT selected",
+    "stable ordering with tied scores",
+    "localization may later become TP",
+    "wrong class links GT without marking TP",
+    "IoU hit boundary inclusive",
+    "IoU localization boundary inclusive",
+    "empty predictions preserve missed GT",
+    "edge roundtrip 1x1",
+    "output dtypes 1x1",
+    "edge roundtrip 100x50",
+    "output dtypes 100x50",
+    "edge roundtrip 1920x1080",
+    "output dtypes 1920x1080"
+  ]
+}

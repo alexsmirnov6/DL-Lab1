@@ -1,0 +1,1473 @@
+{
+  "revision": "d272fb14cdff6e473fafeeeba32aba5f560e9e43",
+  "archive_sha256": "e2ed144a0a2c6dbe351f3ddb09fb8ff2c9ad4f947bdf42b6a52dd4f38a996ba9",
+  "cleaning": {
+    "clipped": 0,
+    "removed_zero_area": 0,
+    "duplicate_images": 0
+  },
+  "splits": {
+    "train": [
+      {
+        "file": "BloodImage_00405.jpg",
+        "sha256": "67739ddd8ae1aadffe21362db0177faef3a7be58039ef602e9094cf2e34b1a3d"
+      },
+      {
+        "file": "BloodImage_00301.jpg",
+        "sha256": "c0a17e4fcb99453a13444cfdb58654fb14340427686594bf75d1e8187c18db1e"
+      },
+      {
+        "file": "BloodImage_00197.jpg",
+        "sha256": "e88012decf2e709a358cd57fd1cdf722375d18f64a30b2b5c199cf4a78780a56"
+      },
+      {
+        "file": "BloodImage_00018.jpg",
+        "sha256": "cb1f417486de83337d4169b5bea035adcaab2a683cf6e340a1c4c7a5257ca22a"
+      },
+      {
+        "file": "BloodImage_00057.jpg",
+        "sha256": "4520416c19be2ebdf55e5fc8fbe2d450b29737d8666317c040f2b66ea2938525"
+      },
+      {
+        "file": "BloodImage_00378.jpg",
+        "sha256": "2098ad52ec4d9c2eba086e43b2700bdde0bd6fdb735ff9e1c50b8cc4b2bb6028"
+      },
+      {
+        "file": "BloodImage_00253.jpg",
+        "sha256": "120249496a7c3edc1e0841d1f2428be6c700646e7ce92784533b1180d64463c2"
+      },
+      {
+        "file": "BloodImage_00404.jpg",
+        "sha256": "5e02fc15a2b4ed52103ed4619f6977c1bbde8382cc2ee3084834b9b0405002a9"
+      },
+      {
+        "file": "BloodImage_00382.jpg",
+        "sha256": "6fc2f775012fad7d21af065aa28746b3ff9cf502de2f0ed2af8008edfd00838b"
+      },
+      {
+        "file": "BloodImage_00236.jpg",
+        "sha256": "c5cab7e8da74425749a60514d242be25ff743de64398ad2b29818b0eaaa3ab96"
+      },
+      {
+        "file": "BloodImage_00248.jpg",
+        "sha256": "901b5ad9cc7839a45cef7f4e2bde0e7cb0f4b9ba0bbebdc0913d5995c33c8ceb"
+      },
+      {
+        "file": "BloodImage_00348.jpg",
+        "sha256": "ca01ddd3f8bb76f9280f96fd0e19c181aa092d5222baee28bcdb2aebff448db7"
+      },
+      {
+        "file": "BloodImage_00227.jpg",
+        "sha256": "2fdb2c48da134f0e3d80fdd7495849e35d06bc468ab8d265b6ea09a9757e4691"
+      },
+      {
+        "file": "BloodImage_00172.jpg",
+        "sha256": "99b4a9dbcb95a51452be9cdc09e555703f2f3d0e9dfb6f5f38daed4fc4b2cc91"
+      },
+      {
+        "file": "BloodImage_00332.jpg",
+        "sha256": "c544c37857cd4e3096bf102a1ea327051adf2ecfbf841fd9109e3a9b9cf2ccef"
+      },
+      {
+        "file": "BloodImage_00403.jpg",
+        "sha256": "69425e5505924f3685410d5edfd31d8ca141dfdfe92642fa745e90ea0d9df033"
+      },
+      {
+        "file": "BloodImage_00251.jpg",
+        "sha256": "da1f7af7befa7a4b7e77a712bb644ad58a2785c43caf26427037ddc9105a3d35"
+      },
+      {
+        "file": "BloodImage_00041.jpg",
+        "sha256": "3a34fc2475073f046a6a52fd94b5c52294f19eaa79a23dfa861d50245f380507"
+      },
+      {
+        "file": "BloodImage_00258.jpg",
+        "sha256": "34645ee571adf2ecb64ff8f060ccb3524d3f61e78964df3078b5e5e2c5498f28"
+      },
+      {
+        "file": "BloodImage_00147.jpg",
+        "sha256": "cb5f75fda63bb95462a56ea478382397179f9f6f3fc793f4dd9c828349f8824b"
+      },
+      {
+        "file": "BloodImage_00168.jpg",
+        "sha256": "8db31c364cf59cbbd87fbf65da74342e93de5291e4bad36be7922ee7538f5f65"
+      },
+      {
+        "file": "BloodImage_00365.jpg",
+        "sha256": "5a16a571e877c3d8aaf009f3490184a5952f14d4533a7dd16bdaaadb0a3bc2c5"
+      },
+      {
+        "file": "BloodImage_00169.jpg",
+        "sha256": "ec279b5de764a0081b239fa876ec31fdd1f8f9e568e6628f2dd3641d6a61ab16"
+      },
+      {
+        "file": "BloodImage_00331.jpg",
+        "sha256": "275b1b2608b03bc25006f14c2601e4b6d995f216db95734bc6f43bf70facdab3"
+      },
+      {
+        "file": "BloodImage_00397.jpg",
+        "sha256": "a312810c7ed2564a59e20fb17d2a02a8a3458c3c466520e75a547e7a81d96e88"
+      },
+      {
+        "file": "BloodImage_00109.jpg",
+        "sha256": "88d1e6ed3879bbc6175e3f760ce38e5e8108b5ac3714f3b635b7cc64a7e6ad9d"
+      },
+      {
+        "file": "BloodImage_00075.jpg",
+        "sha256": "80a8826482b2b78ed71f41a8315c9508a402f9853bbdfa423719325aae9f2175"
+      },
+      {
+        "file": "BloodImage_00038.jpg",
+        "sha256": "334c484e2c4132fd7f06cdc2c9b826f4dbde5a70cf2f6828f1dfecde3d7a8c0e"
+      },
+      {
+        "file": "BloodImage_00040.jpg",
+        "sha256": "defe54e7a039d39202db54784327765bb142d10f8d92d115f497e74998fd923e"
+      },
+      {
+        "file": "BloodImage_00409.jpg",
+        "sha256": "e8541396c1d5f25f18aa406eb0f4f887ec5177136a0b41cddd92f14e05425b56"
+      },
+      {
+        "file": "BloodImage_00285.jpg",
+        "sha256": "e34cf548388bd74e66fde62dae4e1ba7a6077df97b7d0e08b46a013ecf2596b9"
+      },
+      {
+        "file": "BloodImage_00171.jpg",
+        "sha256": "a828000394576ba5e32917e95370f066feb73b27abac20fcf4062b41ca2a9706"
+      },
+      {
+        "file": "BloodImage_00231.jpg",
+        "sha256": "4bdb31f8f96a441614295bca17ed6ebe7eba5dab55b8b8f2a732aa155e06688e"
+      },
+      {
+        "file": "BloodImage_00103.jpg",
+        "sha256": "8aeb84bcf338f50b3d697a5563e9012f69212c73472cba7f72db70923feec0f3"
+      },
+      {
+        "file": "BloodImage_00312.jpg",
+        "sha256": "86454444a8dde5b064afc145448642123682f60e8a3a921b952d47dc263ef9c9"
+      },
+      {
+        "file": "BloodImage_00217.jpg",
+        "sha256": "76b2e16aa9867846a604557a38e3f970c397a0a7cb34160f65e41caea8bb960e"
+      },
+      {
+        "file": "BloodImage_00068.jpg",
+        "sha256": "eed5a389ec1d9aa5dd690926896603d83c10c12fa802409ad782c90fb546c734"
+      },
+      {
+        "file": "BloodImage_00233.jpg",
+        "sha256": "6a43b0f7fe589146ce7b02de41ac8627c74efd6439048bb89f2beea922d2146a"
+      },
+      {
+        "file": "BloodImage_00190.jpg",
+        "sha256": "492080fa708aff54a049b4689a8c094f08cb026c6d2aba464f1fa750dd1e775a"
+      },
+      {
+        "file": "BloodImage_00149.jpg",
+        "sha256": "0c159eb5581a03c20fd6f16049977bc82050f751e34f9c1230f1788a06184452"
+      },
+      {
+        "file": "BloodImage_00246.jpg",
+        "sha256": "7495ad351b301cff175f119fdfc5272f5d39abead84ae0a50dbabfd7cffcd0dd"
+      },
+      {
+        "file": "BloodImage_00005.jpg",
+        "sha256": "2fb0a4559d59dd84db66ba28cea3c407ddd95a80c2b51e0d196cadb43be73820"
+      },
+      {
+        "file": "BloodImage_00144.jpg",
+        "sha256": "37386bcec29e819c8da75c62c4746db81c6a5b979dd669706fb30a5f008d53da"
+      },
+      {
+        "file": "BloodImage_00369.jpg",
+        "sha256": "68b13cdbab361a114d3c9654c6e766fc7115c2021bde4b9999ccf1a934f01593"
+      },
+      {
+        "file": "BloodImage_00081.jpg",
+        "sha256": "1d30b2cf9898f81bde98e8f63ee1fde49c26f4c3c1fb4c9a45ac93f010e2ee3f"
+      },
+      {
+        "file": "BloodImage_00388.jpg",
+        "sha256": "70f1ac6af79638df386aed7745ffc38894643b24c6433429fb5d0f0853b7e890"
+      },
+      {
+        "file": "BloodImage_00307.jpg",
+        "sha256": "2ba6772f9829e4ebf3d3c3495990169064cb25835bfb3b37d68d09acc3c0b0ba"
+      },
+      {
+        "file": "BloodImage_00189.jpg",
+        "sha256": "9ee2ffbfba2a25dcf65ac9418b7ad70021996cfc6de5ee3cc26a3dfd2b0b7cfc"
+      },
+      {
+        "file": "BloodImage_00058.jpg",
+        "sha256": "8eec1c4bbf564cf7dfd78ebd5f95790801d49b40f734aa3c9c1602bdae3135c8"
+      },
+      {
+        "file": "BloodImage_00379.jpg",
+        "sha256": "ed18c55a9dd9c7794f3b662f9ea02cfe90a5aab580383a6bef901fc159d6f412"
+      },
+      {
+        "file": "BloodImage_00033.jpg",
+        "sha256": "8d1588a914e90fc9d54d0f8525e9b97cc4fc3f79a86452ea5467c58b7c8b5b85"
+      },
+      {
+        "file": "BloodImage_00046.jpg",
+        "sha256": "126948632e3766751a882093c2c1b89310ab0fb6ed3c1749634cbb68f7e79bd3"
+      },
+      {
+        "file": "BloodImage_00000.jpg",
+        "sha256": "37b086db80530a1dbeeebede39b3089eec02ba90c6b5117f1158c1df3f398d86"
+      },
+      {
+        "file": "BloodImage_00221.jpg",
+        "sha256": "08634ef86db491c4d968dab5e1f6af965378ee8d085290d03123157a6a22cfcb"
+      },
+      {
+        "file": "BloodImage_00383.jpg",
+        "sha256": "ae7fb2f106e6bc41d4ceb253c260f8b478d3cd60846e4d36e5ab5f1c69cb8d27"
+      },
+      {
+        "file": "BloodImage_00308.jpg",
+        "sha256": "0b71f94b62dcd831990704eaf98ebc8245a98e32a9da887d78d4f35fb3ffe044"
+      },
+      {
+        "file": "BloodImage_00091.jpg",
+        "sha256": "f41481221478d5edb63df617a72af3703f41b71e7c8b166a01a4bf52327912b5"
+      },
+      {
+        "file": "BloodImage_00232.jpg",
+        "sha256": "e2f012ba18ff8a385e2609e208ac45dd44baefed1f41b0cdd87e5c711550c0c8"
+      },
+      {
+        "file": "BloodImage_00398.jpg",
+        "sha256": "08b592427408e442df3f948bead47ce95f1e0453be1cd5affb231d85af2eec1d"
+      },
+      {
+        "file": "BloodImage_00386.jpg",
+        "sha256": "e2fae69df83a53aa935e7785110efc3bcec27f2eb2a671c0c4d00b37f855e117"
+      },
+      {
+        "file": "BloodImage_00276.jpg",
+        "sha256": "f253dd6f5449367e7b6b8a96794250eea9ce671cb099df86e887323c41af83fc"
+      },
+      {
+        "file": "BloodImage_00230.jpg",
+        "sha256": "623778659aeb26c84b255ccba7749071a656d49aaeb4263d2d5199be4f5fdbc0"
+      },
+      {
+        "file": "BloodImage_00400.jpg",
+        "sha256": "950d65440dfbc435ac2a52a8a4113c31dc3cc0436881eda7cae8e57cb097aa4d"
+      },
+      {
+        "file": "BloodImage_00268.jpg",
+        "sha256": "16210a3ff0d106ad4d62726e1850d3481ff1215484149defe0d6ace1803eaec8"
+      },
+      {
+        "file": "BloodImage_00327.jpg",
+        "sha256": "c59bb7a83727d06bce3259962f1ad7e8d590b9e9b8d8f304fa9863a0a3552377"
+      },
+      {
+        "file": "BloodImage_00125.jpg",
+        "sha256": "0dc48161c18d87dcd1c73354ba6fd6d7634dc3409ffac3e1e931926a3c95c484"
+      },
+      {
+        "file": "BloodImage_00314.jpg",
+        "sha256": "6f8552cc98f5bd548af2db2eb87a7ca8a9e94347e19c202fb72046ad5557196b"
+      },
+      {
+        "file": "BloodImage_00240.jpg",
+        "sha256": "4abfefb0c4e3956801769dbc26ac3478970fb2b7aadb3f6b8e43c30bbc97b968"
+      },
+      {
+        "file": "BloodImage_00136.jpg",
+        "sha256": "65e37acad8b53072787f847f400fc66dcc4f3d06517a0ee956a0541423463a6c"
+      },
+      {
+        "file": "BloodImage_00076.jpg",
+        "sha256": "7036aa20f931bfc7220cf8ef414613add81eb117d4d6432f20659bd87ed1c8ce"
+      },
+      {
+        "file": "BloodImage_00164.jpg",
+        "sha256": "50e49864fef0bd0ac929b87d51fc87a22c830fa1cd7fe5d71cf57694141746fc"
+      },
+      {
+        "file": "BloodImage_00317.jpg",
+        "sha256": "1f10ab775906a2b549a007ee925f0908991d3649d8042c71ea0b9f42216c671c"
+      },
+      {
+        "file": "BloodImage_00342.jpg",
+        "sha256": "7a2da71901bf0046e75dd4971bc3aaa011e118e384201ddce53a2dad6fe20fa2"
+      },
+      {
+        "file": "BloodImage_00092.jpg",
+        "sha256": "65eaa182ddf8bcd9093d4ebb412379fd4ef16a1e91c17dff19e7125eadcc4300"
+      },
+      {
+        "file": "BloodImage_00370.jpg",
+        "sha256": "dc99670a0c7053672dd254b1540e8519eae1730caa312322ec995d113b8b0a91"
+      },
+      {
+        "file": "BloodImage_00289.jpg",
+        "sha256": "0e1384a47b733f67d7125e8f72a4687bfa167b21a79f9f880029d32a88b46aa4"
+      },
+      {
+        "file": "BloodImage_00047.jpg",
+        "sha256": "5adc808b92e8b09be361cd1781a8484f40a759594eb9afaa9a8d421d3405399e"
+      },
+      {
+        "file": "BloodImage_00295.jpg",
+        "sha256": "460988bfe05d64b4fe2d9fc5a9fcc20f9d2cc195b6b7003b9b1a8641458e3036"
+      },
+      {
+        "file": "BloodImage_00234.jpg",
+        "sha256": "e19fb20c16bf227e2c624ca4d95fba91cdd8646654cf5e4692c91881a43d9574"
+      },
+      {
+        "file": "BloodImage_00049.jpg",
+        "sha256": "c020615678b8c61efff11972fc218b59308bdaee862867db0fb1c9fbe1dbbd69"
+      },
+      {
+        "file": "BloodImage_00351.jpg",
+        "sha256": "9605b1a65f5fd4b993a2003cf7dd61a44f249fc41878ead1ac58b97ad69dc49f"
+      },
+      {
+        "file": "BloodImage_00010.jpg",
+        "sha256": "05f0d3798528f6e943054fe54d60b7f23eaea0958505bbf60c1ef5943ac7bcb4"
+      },
+      {
+        "file": "BloodImage_00120.jpg",
+        "sha256": "e7efbca8db163746906b2b34784f4dcea25b4e56af9a7cc5eff7940fe16bfa7d"
+      },
+      {
+        "file": "BloodImage_00143.jpg",
+        "sha256": "90e2bf9a4c7bafde59fc11e97bb508586e5e733cc7ab5f8514a71d636a043585"
+      },
+      {
+        "file": "BloodImage_00281.jpg",
+        "sha256": "30546562a18b7fab75825814038ba92c80fd0331a02eda51f666422bc829cf38"
+      },
+      {
+        "file": "BloodImage_00187.jpg",
+        "sha256": "b29d832cea68add6ab27d730578a7522d3a4f7f70512f9233d3ec1e526bb7ebb"
+      },
+      {
+        "file": "BloodImage_00043.jpg",
+        "sha256": "299776ef46eb860476b43de5162905df26144d403d831ac07f35375ffd345299"
+      },
+      {
+        "file": "BloodImage_00338.jpg",
+        "sha256": "4748a6e66ba38ba92de1626d5ad332c502c9eefbb77e93d3e4545cab8268bcd9"
+      },
+      {
+        "file": "BloodImage_00035.jpg",
+        "sha256": "e555666de9416db32d8fb87870e05bec3ce99451988bb2bce3faf3b1e4ec8116"
+      },
+      {
+        "file": "BloodImage_00157.jpg",
+        "sha256": "b5f89578a32bac9eaf6579a7885cbc0411315a4758c40178c5e33bec37819e41"
+      },
+      {
+        "file": "BloodImage_00101.jpg",
+        "sha256": "cf88606bd1a36e73e11d6e4cbfaa11e542f1043d1e118cdc9ea9675136c9a519"
+      },
+      {
+        "file": "BloodImage_00265.jpg",
+        "sha256": "3f2ed1d0094e109206f04660f86435c22d87881dc494c36ac920f1955b33d394"
+      },
+      {
+        "file": "BloodImage_00135.jpg",
+        "sha256": "dc8dad90f89245e299d8faf1bbf318a08a75fe51f84ec8fc185edb1bcea5c6f7"
+      },
+      {
+        "file": "BloodImage_00002.jpg",
+        "sha256": "8f1268cf5c5a8c6f34674e695b708064fce08f3f3e12e49dd6c342a4d87294e3"
+      },
+      {
+        "file": "BloodImage_00335.jpg",
+        "sha256": "63d4d649635c6c08bb3dc79e8f51faaf9f111055f5b803349144a63f69210c07"
+      },
+      {
+        "file": "BloodImage_00334.jpg",
+        "sha256": "87bbe0bc712bfe5af968819c4e414fac66ae94adf40b864456c998ddbbf8d094"
+      },
+      {
+        "file": "BloodImage_00017.jpg",
+        "sha256": "6359257b55d29f8404c491e058b4e5a969da05d954a609e6c961abd0a567daf9"
+      },
+      {
+        "file": "BloodImage_00309.jpg",
+        "sha256": "37a2d79db4adbf5aab8ffecb5e4f9a96c82ef3c10e08fae569c6b28e9f8c4bb9"
+      },
+      {
+        "file": "BloodImage_00352.jpg",
+        "sha256": "d597a6198a952bb26c7ead37802c648114b448ced29a3d3e24874f54bc344b32"
+      },
+      {
+        "file": "BloodImage_00180.jpg",
+        "sha256": "0aa4764f95d68d12f1ed4b69111fa67ffff7cb268588848192ec3b6c1507acee"
+      },
+      {
+        "file": "BloodImage_00133.jpg",
+        "sha256": "e544edf97631d52032956f9d4cde0aa9de748f1a2073d39d4e9e2ddf6a447bb3"
+      },
+      {
+        "file": "BloodImage_00165.jpg",
+        "sha256": "a14df260d8adfc8e6dc655c74e26ae86056fc092f709235981935311b32b9573"
+      },
+      {
+        "file": "BloodImage_00284.jpg",
+        "sha256": "f1fc1dbaa1bb4f8c5005d38d1344ac61da4d8e7f99fdd363609839c1e9028ab3"
+      },
+      {
+        "file": "BloodImage_00377.jpg",
+        "sha256": "254599ed65c03eab11f9f4be95fef895a5d7fc1a1ce2cb8362151c54e181ac33"
+      },
+      {
+        "file": "BloodImage_00320.jpg",
+        "sha256": "5439204b25622439213456668096a1755e5875f0b8ef3ada76c8abc69286df88"
+      },
+      {
+        "file": "BloodImage_00175.jpg",
+        "sha256": "1353add334473ee02370eb80b9da14e658ee450657a73d86c146afa673c99fcf"
+      },
+      {
+        "file": "BloodImage_00123.jpg",
+        "sha256": "b8ee9f77e92b0605dc211536b67c9b88cc396ecbc14a82eb2c91187ea143c3c4"
+      },
+      {
+        "file": "BloodImage_00391.jpg",
+        "sha256": "76280171aabc6368dce6a4e49ba2c8cfe959c5553469153b343125b60a6ad638"
+      },
+      {
+        "file": "BloodImage_00127.jpg",
+        "sha256": "9c9abd73627887c4c3d807ab76d6043f775537cba710600a7cc848361dc67b18"
+      },
+      {
+        "file": "BloodImage_00226.jpg",
+        "sha256": "d214de6a648c3aabf50a9b6eb639985722b39a39a68993dcb7d6d21ebb4fe407"
+      },
+      {
+        "file": "BloodImage_00267.jpg",
+        "sha256": "a602cbd56bf9469577611ddc42486733cf13e021b1cd6f1d0fdc3b0e036a5a65"
+      },
+      {
+        "file": "BloodImage_00044.jpg",
+        "sha256": "4aeb1895ea9afab4fa103b1ca714bbf9d9c1241982d02dcc2d536c92885ac7a2"
+      },
+      {
+        "file": "BloodImage_00384.jpg",
+        "sha256": "761cf98b8dca6364ca2549a2a4fba5b575d40ef0428e588c4f0be1e429faec4e"
+      },
+      {
+        "file": "BloodImage_00355.jpg",
+        "sha256": "cf131e20602ff97994f37ba5f0374ed098dadf432f5b3d602ce8191d9bb30778"
+      },
+      {
+        "file": "BloodImage_00012.jpg",
+        "sha256": "020d242281a2ee6f4d88591779236a1c2d5fde7bfe74c3dcc3a6c02b3624f633"
+      },
+      {
+        "file": "BloodImage_00099.jpg",
+        "sha256": "6b8985f9f40ce062a3ceacd3effef47e62e856431aff336ed05243ab5216653d"
+      },
+      {
+        "file": "BloodImage_00139.jpg",
+        "sha256": "f0148697676df53ba29d89a0f48e285f9b984322efe8d3eac9087161c015e239"
+      },
+      {
+        "file": "BloodImage_00244.jpg",
+        "sha256": "832381358ede88052ced56411c07da3cbbaf0bad01c7bc1f9be82b61742e120a"
+      },
+      {
+        "file": "BloodImage_00069.jpg",
+        "sha256": "7200239ea06a315617877f797b1c3e87f50d251e4eb5138386bdda64017322ce"
+      },
+      {
+        "file": "BloodImage_00028.jpg",
+        "sha256": "9691137515f43ab25f9665b3147d91f58af816e17aa2cf5d4953dd5d247f27e5"
+      },
+      {
+        "file": "BloodImage_00097.jpg",
+        "sha256": "526df60b156767ef499ce5d167821551019fe95c1cfc6a7535f76246a94ddc97"
+      },
+      {
+        "file": "BloodImage_00372.jpg",
+        "sha256": "e8f7b2e931abc01f5b0f44b7f6e4e6200faf992d0d1eff6b4d40750ff6319de2"
+      },
+      {
+        "file": "BloodImage_00211.jpg",
+        "sha256": "9f8a621b6b785645b1579e79e460858def94ed204c7af300fbec3b09e6ac3ac1"
+      },
+      {
+        "file": "BloodImage_00254.jpg",
+        "sha256": "7188cea700d53cc18d09656e672f8e3142086288b8e149bad0f190b4dc824336"
+      },
+      {
+        "file": "BloodImage_00196.jpg",
+        "sha256": "e7086bc86c6393ecb207dc79c1b612e17a5108532272e9225d3e823837a67bd5"
+      },
+      {
+        "file": "BloodImage_00337.jpg",
+        "sha256": "9aafac8f93f172fccbb432177468dc550bafeae14872af93f137675fca03eacc"
+      },
+      {
+        "file": "BloodImage_00026.jpg",
+        "sha256": "0d5895b45b8213de1176c9ddf3c0c3bf0b194d9891d2e53fcb80036796b203b7"
+      },
+      {
+        "file": "BloodImage_00191.jpg",
+        "sha256": "07bc0f4087279791c59f5651a844795ae230035b86a4218dbd3a4a50188c4991"
+      },
+      {
+        "file": "BloodImage_00008.jpg",
+        "sha256": "c31efce76c8444b437c7d44219473b8e92597ec34d959d6f6c035decc1c31f31"
+      },
+      {
+        "file": "BloodImage_00141.jpg",
+        "sha256": "e6c88c7212828be495695ef66b440140b91402725e119731fe99f7e2c24a6c3a"
+      },
+      {
+        "file": "BloodImage_00073.jpg",
+        "sha256": "1de6345a7705fdbefd391ea5b2e1d939dbac37b060dec9e67302afc349c6b804"
+      },
+      {
+        "file": "BloodImage_00389.jpg",
+        "sha256": "6bb88dd7bfde7bb233f79883b2c0ae8d2da09db3a4284b080b4e9882f88e9530"
+      },
+      {
+        "file": "BloodImage_00079.jpg",
+        "sha256": "2847395a1f3bb9fc2d2ea587163fa734f17ce3ca1c2298d28f39436e5556b0e8"
+      },
+      {
+        "file": "BloodImage_00279.jpg",
+        "sha256": "20cdba4ae7b9d4e198875845e4b1d12e897f49e9c8582829bae98303ea94d532"
+      },
+      {
+        "file": "BloodImage_00257.jpg",
+        "sha256": "fb1cfd423bd28790a9a8aed457d7066f2fcd670028bdda367a3584368f86770a"
+      },
+      {
+        "file": "BloodImage_00229.jpg",
+        "sha256": "af9bf3eba53244ae5c62ef554f81ca8a297bef27421346047d1940fb9fa52864"
+      },
+      {
+        "file": "BloodImage_00252.jpg",
+        "sha256": "1795c1bb1305dd2fc24495343db3479e8aed5fbf6bdbb200f6ea2df258d7fec1"
+      },
+      {
+        "file": "BloodImage_00274.jpg",
+        "sha256": "3eda117014d23ec1b40bcecdf1dd7eb556d1a780d5ae773ca436bf9078284b5a"
+      },
+      {
+        "file": "BloodImage_00070.jpg",
+        "sha256": "cc633a4256ef32305120c0f59fbc18e5872f5ce36a6f0d6a0fc9b0e579dff76a"
+      },
+      {
+        "file": "BloodImage_00296.jpg",
+        "sha256": "6e69787dc21706445f923484066409c03f450b4cb5e84dbe0f2451d08d0acf3c"
+      },
+      {
+        "file": "BloodImage_00282.jpg",
+        "sha256": "9bb06efe174b2c4b2c7812fd003a2142d5bc4d4f302f3f9d2c6a4ce9aa4d81c6"
+      },
+      {
+        "file": "BloodImage_00045.jpg",
+        "sha256": "65a39407b3058e39c171d9424c119a71ac7e42ee4c6bf39a704d84278e73a506"
+      },
+      {
+        "file": "BloodImage_00323.jpg",
+        "sha256": "962b89e5aa80a9743bd015ede48181dde24d2ceb01a0a79e611491569c4e668b"
+      },
+      {
+        "file": "BloodImage_00235.jpg",
+        "sha256": "edeafc3cc470029fdfb01a0b0e88e5052e177da56a737ae9c005c30317584518"
+      },
+      {
+        "file": "BloodImage_00006.jpg",
+        "sha256": "53c240d8722e711fbc1841624fa82a58628ef82783e6368727a0dea4940c09ba"
+      },
+      {
+        "file": "BloodImage_00104.jpg",
+        "sha256": "2b649b6293d81e93009b1bf3d52fd6cabfc4328de27cb7b61f4370cf5b93663c"
+      },
+      {
+        "file": "BloodImage_00288.jpg",
+        "sha256": "d2bd783d22e7b10ff5626dc920384bc1319b5c1a52a54fe55cc4cf785d4dba7c"
+      },
+      {
+        "file": "BloodImage_00066.jpg",
+        "sha256": "c35e14611d5746ee856e927dd63c77b254e7954864e9a120d1243799af78be73"
+      },
+      {
+        "file": "BloodImage_00212.jpg",
+        "sha256": "6bf0439f72c4270cb0c91de6d1dee7e8d265773a08df6617ea01dd06a5871ef2"
+      },
+      {
+        "file": "BloodImage_00114.jpg",
+        "sha256": "fc3b5f1fea379e7afda22338398bb1992c211c867a4af80152313d0b8f641eff"
+      },
+      {
+        "file": "BloodImage_00178.jpg",
+        "sha256": "d098faa693013817dea82758ab550f46be77ae28fb4ff7c6534ebb42bd05baef"
+      },
+      {
+        "file": "BloodImage_00255.jpg",
+        "sha256": "052c4f62bbdf907def677fcb22c3b34c3c0140f50a526d95946d9a7ce83c53ff"
+      },
+      {
+        "file": "BloodImage_00298.jpg",
+        "sha256": "d9178ee4279c5d9f92a5bb211b064a97ef9616a79591d2ceb5c91cf00cad3b65"
+      },
+      {
+        "file": "BloodImage_00203.jpg",
+        "sha256": "bd66a69b15731c61423d398cd0d28f341f4e18f533266cc8beb15b299cb0f609"
+      },
+      {
+        "file": "BloodImage_00013.jpg",
+        "sha256": "b802d182dc3390871d056da33d89ae752a8f929b0114c5ade4e63b3bf8ff11f5"
+      },
+      {
+        "file": "BloodImage_00108.jpg",
+        "sha256": "d1dd7c5c824715e869a18b19952a709733e4ed1935c33385935806e08608adf1"
+      },
+      {
+        "file": "BloodImage_00333.jpg",
+        "sha256": "0ca522f63c86388203fe543638b31bef0ac33ee6b952ca528709f7ff9a922b62"
+      },
+      {
+        "file": "BloodImage_00156.jpg",
+        "sha256": "2244731a29f1e794909d0b9fb6c3fddcf0a817ec0be0041c59150a758d03427e"
+      },
+      {
+        "file": "BloodImage_00184.jpg",
+        "sha256": "26c4b8e44fc103a6beface85f6a973086c49cca66ff43604d437de45d8e1142e"
+      },
+      {
+        "file": "BloodImage_00237.jpg",
+        "sha256": "006b12e2ebbb295a32c3a9efdf412c35cd70044b4b37ea35c68483d7b96b67ee"
+      },
+      {
+        "file": "BloodImage_00137.jpg",
+        "sha256": "84acf1235efd685cc72f9fd3aac8cc1ec42809f96134c39dd2193bb99286b751"
+      },
+      {
+        "file": "BloodImage_00152.jpg",
+        "sha256": "726943dfd5692c898a3e451e2aa7b9c326c1bd1e8cace979ff5c9e2e39f885e8"
+      },
+      {
+        "file": "BloodImage_00193.jpg",
+        "sha256": "4a3dc925fb66937944c134b834e56afba69e93dbc62972a2dea233ab21c313f7"
+      },
+      {
+        "file": "BloodImage_00077.jpg",
+        "sha256": "63a4d3e1928abc62c37e1b99f2a0b4388e25e96458dac98ce94672c92db6ea95"
+      },
+      {
+        "file": "BloodImage_00220.jpg",
+        "sha256": "41524ab359097da7508c053a9617a301cc4255184d0d45458183ef227a18381e"
+      },
+      {
+        "file": "BloodImage_00261.jpg",
+        "sha256": "c523870f2617a2d28e96f7344455084a73eab647ff9d40798d9a6bca6eb6eefd"
+      },
+      {
+        "file": "BloodImage_00347.jpg",
+        "sha256": "913d6d7614d0809444d4a856302c4d0d16c8e8ca45b16edb0899045d9358a3f2"
+      },
+      {
+        "file": "BloodImage_00362.jpg",
+        "sha256": "becb7d09b00797bfb6946272c829318ed559fdf10c868f5bcbb847ce8f9d562a"
+      },
+      {
+        "file": "BloodImage_00039.jpg",
+        "sha256": "f13383e0bcce21879845bf5b237104447c024d78d3f29f0f6cea4c23d40344aa"
+      },
+      {
+        "file": "BloodImage_00030.jpg",
+        "sha256": "fe952c1caa9fb872377bd4561df8b678c6ddd44c10632bdf52ebffb0e3969b69"
+      },
+      {
+        "file": "BloodImage_00174.jpg",
+        "sha256": "c77f69ecfef216177c1430a198be1bac6f0dd7af4fe9eb5f2c60746296241977"
+      },
+      {
+        "file": "BloodImage_00262.jpg",
+        "sha256": "cecfef266c3df6b18ce14ff4f29bbe8aa37dd7b529276ed4cb23203c5c13d0eb"
+      },
+      {
+        "file": "BloodImage_00266.jpg",
+        "sha256": "167ab0fade933a9f932d4a2bb4b84a5871cfcc41f9675cd420814242e0c40976"
+      },
+      {
+        "file": "BloodImage_00345.jpg",
+        "sha256": "f6f1b513f3ad981515d31aef7745efbab9ebcf6db0688bc2f95432741c348572"
+      },
+      {
+        "file": "BloodImage_00393.jpg",
+        "sha256": "100a5f8782ed27b59ed5056864b9d3493212a4101c3693995ad76ee8c4192f0f"
+      },
+      {
+        "file": "BloodImage_00110.jpg",
+        "sha256": "2cd2118ed11a3ebc3d53fd0856281ce9c15d0efb05c3beed6988b70f6c13ac55"
+      },
+      {
+        "file": "BloodImage_00004.jpg",
+        "sha256": "aabc4227df33713309661bbaadb1678b3d203c08937d6a005fa8f3dde4290bb6"
+      },
+      {
+        "file": "BloodImage_00055.jpg",
+        "sha256": "95d7cd81d738c92a5905583750a0ec357dbb7c7fdbc2ebc3f505ccf5845abcea"
+      },
+      {
+        "file": "BloodImage_00299.jpg",
+        "sha256": "b71931126af749547c6bad5810a46c2005b744c773a8a2dfb7286f59e185b322"
+      },
+      {
+        "file": "BloodImage_00050.jpg",
+        "sha256": "483a6f119c189659fc96047e6c0c324ab50134831c12d0b5440a5004ca7f16c0"
+      },
+      {
+        "file": "BloodImage_00048.jpg",
+        "sha256": "155fe006af3d472aca53d28bd7011870760db2b7f28c5b96d4ff1f5cc16ed686"
+      },
+      {
+        "file": "BloodImage_00100.jpg",
+        "sha256": "52a0952c5804c0e578455809ba7d4af4445c5aef8b57f2e9a068c030d3d2805e"
+      },
+      {
+        "file": "BloodImage_00198.jpg",
+        "sha256": "680192baa54ac63c390f16e8c10aaae8ac1f92f944dda43f5d6ce143f0bfe34a"
+      },
+      {
+        "file": "BloodImage_00402.jpg",
+        "sha256": "9cc2266e0b3cc84f7abdd51e8b2246277cae626fa6bfbb00e9f6e2c9058cf97b"
+      },
+      {
+        "file": "BloodImage_00371.jpg",
+        "sha256": "a5b043d4f7120dd42da4f139accf3b0b1f9aa45ce5e6038a57ef3421fc505889"
+      },
+      {
+        "file": "BloodImage_00065.jpg",
+        "sha256": "8788afbe219fadabc417f6c16d409b2588edccca840234bc21dcac48e5aa4370"
+      },
+      {
+        "file": "BloodImage_00245.jpg",
+        "sha256": "878400c236f12399bfe5df00f6fd81f7e3181063416c395f13146f875946b7e7"
+      },
+      {
+        "file": "BloodImage_00176.jpg",
+        "sha256": "fee851a59d5cdbcf2c2b62008551422fa64af92488f49571e0c7d90de65b4a99"
+      },
+      {
+        "file": "BloodImage_00228.jpg",
+        "sha256": "7665a58fe789cf899fead5b380720af31807bc81ec105ceb2b815c7e23683717"
+      },
+      {
+        "file": "BloodImage_00361.jpg",
+        "sha256": "253d4be5887ff4119d522216e443cf8d0fc9cca681c6807fe6b89c64bc2367d1"
+      },
+      {
+        "file": "BloodImage_00313.jpg",
+        "sha256": "afefdcf763796181f86ff8398ff763d1fc4a52fec853bbe80466721d6644e4d4"
+      },
+      {
+        "file": "BloodImage_00204.jpg",
+        "sha256": "f6ae289f07a60238e00af9d27a90567c743c909ab3f294fbb0d4327e7077748a"
+      },
+      {
+        "file": "BloodImage_00113.jpg",
+        "sha256": "f568eec4975a44b2da8f2e8c1431bd0ed798ba34fefefab6b1dbc1675cec130a"
+      },
+      {
+        "file": "BloodImage_00216.jpg",
+        "sha256": "dfb0110c8150c36a0747004107e4972e9adce071fe9e6e4a7e2e9cce482fb911"
+      },
+      {
+        "file": "BloodImage_00336.jpg",
+        "sha256": "c095cbea487918e9a96cccd1d9e8890fd2827b98163989ced9d20436d579a729"
+      },
+      {
+        "file": "BloodImage_00090.jpg",
+        "sha256": "8d34baddc4b4843c32e02fb6b37339e83166e770cd8a3ed7c7632a5a4754cf7f"
+      },
+      {
+        "file": "BloodImage_00287.jpg",
+        "sha256": "350cde79b39402779e1cb4abadb2a8c32477be07888d1ff9a06f3add73cb2081"
+      },
+      {
+        "file": "BloodImage_00053.jpg",
+        "sha256": "aaf25240ba5bb752dd7aeedc1b243e7af99c191272f5f7eb30bc05a624d5b591"
+      },
+      {
+        "file": "BloodImage_00162.jpg",
+        "sha256": "ff98f7336dfbdcf6521fa94e1243944008453e2c6e058d264c984814f400b11a"
+      },
+      {
+        "file": "BloodImage_00396.jpg",
+        "sha256": "9ca91dcc54f3eeeff65f3662949af1a9fd894b23a07e7dc79e4af7a9b45fbb04"
+      },
+      {
+        "file": "BloodImage_00275.jpg",
+        "sha256": "0c40b1155d7fcd33daeb1a5ccdc0d0f9ac50d9724dd3c1ab8f5cf9ade1450f6c"
+      },
+      {
+        "file": "BloodImage_00283.jpg",
+        "sha256": "1b5ddb6655500de57bd1af2bca0eb8b15190ddf53fbb030fa59a1b0794b51cc3"
+      },
+      {
+        "file": "BloodImage_00209.jpg",
+        "sha256": "27a2f84543ebc56e5596576e5d3ea55c6e907eb3ac1d137fc6669ffa3557c527"
+      },
+      {
+        "file": "BloodImage_00037.jpg",
+        "sha256": "4062a73f8bbc09b63bceb31dd6d42cc1810273c9d846f1c7c9a09213717b1e0b"
+      },
+      {
+        "file": "BloodImage_00142.jpg",
+        "sha256": "44421d5b309c480c015e29ff7310f6acbc59b1c69fa165f11f347be233132f19"
+      },
+      {
+        "file": "BloodImage_00029.jpg",
+        "sha256": "4b2cd554bdfcda34bdbf4e17458cef260e1fbafdc7f911458eda1a1ff7bbbf4c"
+      },
+      {
+        "file": "BloodImage_00177.jpg",
+        "sha256": "3e62d010c22dc48b3f8c92c1dd0c7457192636ec6bae7890ac480c1d25676f43"
+      },
+      {
+        "file": "BloodImage_00385.jpg",
+        "sha256": "165fdb8d46271575a2ca0ecbf46d6fab5037bb31b35c5b4884947bdca097cce9"
+      },
+      {
+        "file": "BloodImage_00014.jpg",
+        "sha256": "abf8db986b06ac5b08932d3f37eccd0adc3b59e6b3ca2a033d458415fbd2e0d9"
+      },
+      {
+        "file": "BloodImage_00023.jpg",
+        "sha256": "9cbec23d0151a197e405c2189f43e2a7e822415b92dd2a79c6c1593588163f58"
+      },
+      {
+        "file": "BloodImage_00241.jpg",
+        "sha256": "1dfa284314cc55cf7a5a77e3daa0004669063ed583ae833dc98c87fcacec685c"
+      },
+      {
+        "file": "BloodImage_00264.jpg",
+        "sha256": "b958f952bcad5821fd6dc2d4ffb70c30e5d4c012a23b88ff20a09249e9b8829e"
+      },
+      {
+        "file": "BloodImage_00163.jpg",
+        "sha256": "aa871b42c20a064f55eff4a11cf49f101296f96c3217e96926beaffa1161072d"
+      },
+      {
+        "file": "BloodImage_00015.jpg",
+        "sha256": "be5b1fe006f339bd73c0fb82cf524d0968864796c52305a474dcdcd48eb0920d"
+      },
+      {
+        "file": "BloodImage_00098.jpg",
+        "sha256": "a3f752b44af4232ad39e310a023c24f7817723be203979d1f2c8ae285c55faf3"
+      },
+      {
+        "file": "BloodImage_00278.jpg",
+        "sha256": "174680643af8fd8653710bd6b3e5d89a024edcc9194dc7cbcdb043c9b33282a7"
+      },
+      {
+        "file": "BloodImage_00088.jpg",
+        "sha256": "4ebcfff7961ca76f7c57fa71cc11053d05713aa2905006d4f5e1c64af787006f"
+      },
+      {
+        "file": "BloodImage_00200.jpg",
+        "sha256": "c642e76d61771bbd10b83dfed1ec4cd77df86203f4eb1f065e170408d4cfae03"
+      },
+      {
+        "file": "BloodImage_00166.jpg",
+        "sha256": "516b5146488e5574124d5900a18b4e3537fb87629ad2a9c882997262da0a3dde"
+      },
+      {
+        "file": "BloodImage_00019.jpg",
+        "sha256": "dbe6ab871ec72fa1731af77719e06435442e3712f7c5449997ff47efaf66b0cd"
+      },
+      {
+        "file": "BloodImage_00161.jpg",
+        "sha256": "81b751037dd79ea722f2c9b02376bddb3bd9dfe97a10b6e2e9c5bf79a8e4df72"
+      },
+      {
+        "file": "BloodImage_00364.jpg",
+        "sha256": "06ab3363d345cbeb648d21ab0f9541fd5c6594a7d048d01ccfd2d4df07b0af23"
+      },
+      {
+        "file": "BloodImage_00056.jpg",
+        "sha256": "b4fb97fbf7a97d6743c133f209bd7e88616e6d74695aa28037762cdba6090eef"
+      },
+      {
+        "file": "BloodImage_00300.jpg",
+        "sha256": "de7d3ddd32fccdcee74b84af5ba24e712d44605c804bd9c057f6430179e8df84"
+      },
+      {
+        "file": "BloodImage_00111.jpg",
+        "sha256": "6a4ae120c4d37594d6afc942c62f4898403042cb63bf5fcc4409c1fe38191487"
+      },
+      {
+        "file": "BloodImage_00208.jpg",
+        "sha256": "524411ccc03b87606e1c6a0728c859f133d0e9503b9d6f2176d35ef06ba7a026"
+      },
+      {
+        "file": "BloodImage_00107.jpg",
+        "sha256": "b0d46a76fbd08db22bf25aed2bbd1891ca74af11617e4dc929ad68073a3e02ec"
+      },
+      {
+        "file": "BloodImage_00410.jpg",
+        "sha256": "92010860df9ff39af9351f65a60bd95a85c89f0396c47c7b8c59c09a4702f58e"
+      },
+      {
+        "file": "BloodImage_00072.jpg",
+        "sha256": "762ad4a19e79280eb8b6e5068e8d8b8928f347f93d438edaa4b0f6baf3325fec"
+      },
+      {
+        "file": "BloodImage_00034.jpg",
+        "sha256": "2717f74e2d7514f06f70232af8d6b115c417a1de4a4b2df11ee46b7019dc74e5"
+      },
+      {
+        "file": "BloodImage_00009.jpg",
+        "sha256": "abeebd5b89a336d3502bab29cf48140245ed7ecdf8b6d7c358711697b6df8352"
+      },
+      {
+        "file": "BloodImage_00095.jpg",
+        "sha256": "b3ecfb0961d78041f1a1707ae6d51a0225ed2306e0b16b02cd9d96db0d5a3ebd"
+      },
+      {
+        "file": "BloodImage_00349.jpg",
+        "sha256": "f6e024b560c968144b129f2b1e07ce8cdc685239ad3b141ae3e40b989d291dc2"
+      },
+      {
+        "file": "BloodImage_00250.jpg",
+        "sha256": "acbe14983e00fa0c61f842a481cb8483b4faaec4b7c79b741aa0db4374e41513"
+      },
+      {
+        "file": "BloodImage_00259.jpg",
+        "sha256": "d0b465204fe6dfeeae399f60cd031e40ef85b419d7b1f7053f8881271541bddd"
+      },
+      {
+        "file": "BloodImage_00290.jpg",
+        "sha256": "993696da0011567012f3e226ee3cd556ea6882060aec28326eccec1e359464cb"
+      },
+      {
+        "file": "BloodImage_00247.jpg",
+        "sha256": "630a3538b51de487a334c1b16f819db3c9b105465a23a05270fe2f12e3d67cf3"
+      },
+      {
+        "file": "BloodImage_00330.jpg",
+        "sha256": "163172d32761fdb77d2b0734c83042fd34b9dc0253593dd83022467e88be2d97"
+      },
+      {
+        "file": "BloodImage_00303.jpg",
+        "sha256": "7802ac88c6c5727f6463a7c4ef4445f779d2293adba35143c6c2e455e941a2aa"
+      },
+      {
+        "file": "BloodImage_00390.jpg",
+        "sha256": "f24dfdd68d3906e632ac9a21a35ca021133cb2e26b3c55a2f7e8b70aff6dc1d3"
+      },
+      {
+        "file": "BloodImage_00154.jpg",
+        "sha256": "855f8a4ae4c7bb3e458886d0988e8ce0c2dcc04672ccb6e01cb6b5a5813797a4"
+      },
+      {
+        "file": "BloodImage_00183.jpg",
+        "sha256": "69d6b98454d0d327e7365221c9d455e4c989dd5689bfd667b8e3f93e01da13de"
+      },
+      {
+        "file": "BloodImage_00016.jpg",
+        "sha256": "213de3836698b9947a4ec81a72df78f2ca1f48590e0a06e88731619b4069b796"
+      },
+      {
+        "file": "BloodImage_00322.jpg",
+        "sha256": "6580b1f43d99867d29df4d9bcbaf3311d7c705fed0c539460efc4ca5babbb739"
+      },
+      {
+        "file": "BloodImage_00117.jpg",
+        "sha256": "089a31710b9d0509fa599755c4a4668177476a7fc649834dbecd3995c2bd25af"
+      },
+      {
+        "file": "BloodImage_00201.jpg",
+        "sha256": "b8aaa512810862eb3eefabd45fe78c6e4ed294a359b7449a8a539cfc9931bcb2"
+      },
+      {
+        "file": "BloodImage_00293.jpg",
+        "sha256": "43729df532df7bac34ea91da6fb608c6782363331633ed3c589825f99bd1c7c4"
+      },
+      {
+        "file": "BloodImage_00160.jpg",
+        "sha256": "db81d867058e2a485fc3592f6474b57f0351fcd702dfa5fef1f45dfd241e2818"
+      },
+      {
+        "file": "BloodImage_00093.jpg",
+        "sha256": "7c0d3192d059e02045d96efac04df6ee2a2e93af378e866af9e4160676970385"
+      },
+      {
+        "file": "BloodImage_00223.jpg",
+        "sha256": "c27ecc6b0ed3eb735a180b1da216bf0160740b517065e8e546003a169e972d4d"
+      },
+      {
+        "file": "BloodImage_00083.jpg",
+        "sha256": "e2a0057143e068ef5d64efc655579f3d0ea6b1a1738a2ecd37626eb7690e3edc"
+      },
+      {
+        "file": "BloodImage_00126.jpg",
+        "sha256": "82bcfe897b41fd2a98acaab5d351b836500fef0c2438e1f579ea6a57eba2619b"
+      },
+      {
+        "file": "BloodImage_00242.jpg",
+        "sha256": "7cde89175ec05076e3e5555b017f83a86b7054056e80d174ae7af2a15e4060f8"
+      },
+      {
+        "file": "BloodImage_00132.jpg",
+        "sha256": "a83d166b465a7336595044ade73f8b579c1fd5568ecca68c95c9152fc18dad35"
+      }
+    ],
+    "val": [
+      {
+        "file": "BloodImage_00032.jpg",
+        "sha256": "222308a9938283ffca2407b959ea6f1d068885a77c57050b0743ecd54bab1d97"
+      },
+      {
+        "file": "BloodImage_00001.jpg",
+        "sha256": "c8bbd52426a5ffa33b57656efc0848f8c3ec165b290908ae4d9f216d07b0cf33"
+      },
+      {
+        "file": "BloodImage_00225.jpg",
+        "sha256": "3262497471fc671cd1d8856599a81f6254964d6fec6776e62a6c1812855ec382"
+      },
+      {
+        "file": "BloodImage_00150.jpg",
+        "sha256": "59e414eddb7908f3ec8428b694446182cc059699318040b16a2486cc71d9ebdb"
+      },
+      {
+        "file": "BloodImage_00407.jpg",
+        "sha256": "5cf5ae1bdf3ab1fef1961ab0309b84a3c4e98d324f1fa7e05424bdc28f06ca90"
+      },
+      {
+        "file": "BloodImage_00202.jpg",
+        "sha256": "4c4e99cad95c2b9900e2cd6d0054af33f1c705f1c01638630870bc8be73edc2b"
+      },
+      {
+        "file": "BloodImage_00376.jpg",
+        "sha256": "b2dd598c2a7853b627687ae01c141cb74ba439244dcdde653cac62e2356fc268"
+      },
+      {
+        "file": "BloodImage_00291.jpg",
+        "sha256": "d88af8cfbe005a12a0a4dbac6c7d5968bf4c393f2cae586fd7c8aab63d9fa144"
+      },
+      {
+        "file": "BloodImage_00292.jpg",
+        "sha256": "6c8e0aa289b354db97b86f1dee1e2121888d3d6421235441d1e519885843ae11"
+      },
+      {
+        "file": "BloodImage_00207.jpg",
+        "sha256": "7a3d31b21296b84e42dedbc0d37bf9ef24ce0767e809d39c802f2a5dad11c925"
+      },
+      {
+        "file": "BloodImage_00366.jpg",
+        "sha256": "96a22933a016232dc8c33bb183bbad170b71b7cae43dc9c6be625f4370dcab4e"
+      },
+      {
+        "file": "BloodImage_00130.jpg",
+        "sha256": "36c13c7ed81b1ee64f65fdfa959e047f1bd04a972ee70de599b60d02d4c0c971"
+      },
+      {
+        "file": "BloodImage_00011.jpg",
+        "sha256": "60d875a08feb029e9f17838c053848566b6f1c09a57d1d6b8d58788387a25c8d"
+      },
+      {
+        "file": "BloodImage_00305.jpg",
+        "sha256": "8f331c1f6ab2cab24ad7c95f3a6df071e330eaeb33b2ea784a063a06949f116a"
+      },
+      {
+        "file": "BloodImage_00263.jpg",
+        "sha256": "247f6fc48e2de139bf2e14a01bbfedeb782b2c457ca0419c7668d500f98b9645"
+      },
+      {
+        "file": "BloodImage_00195.jpg",
+        "sha256": "b5b329fdc71799ed63a52a091f8f23823275a9f7edaddbc0a9c27cfc3c7b8aa0"
+      },
+      {
+        "file": "BloodImage_00210.jpg",
+        "sha256": "f2d3c7e742f00cd62228d9f8a4455113ed7861fa62c5941ed888fcecaa081dec"
+      },
+      {
+        "file": "BloodImage_00054.jpg",
+        "sha256": "b80aaf5d9ea5d254e5711ef9630ff3b66dcf56b57fb404bb500587de793c9c32"
+      },
+      {
+        "file": "BloodImage_00343.jpg",
+        "sha256": "e88e0972de96be0ae3f2cab56b9df5c3d56e83634221dd1a2d9c92e626fa25c6"
+      },
+      {
+        "file": "BloodImage_00159.jpg",
+        "sha256": "e23a8f38be70f6a6e6c09da63513f0c182a2a3fa8446534bfcfbc3c74d76e9d1"
+      },
+      {
+        "file": "BloodImage_00319.jpg",
+        "sha256": "68497333b2e4c9ce3d082a93e4ef13ff2b5631e18035601a90dfca4d663946c7"
+      },
+      {
+        "file": "BloodImage_00020.jpg",
+        "sha256": "2b1ee0996bb5580472f8fd1533589dbdc9d2187fb95645b1f2dd3bc1a25f5cb6"
+      },
+      {
+        "file": "BloodImage_00260.jpg",
+        "sha256": "96fd2b03cdeed67b8be637f66de9904ff5a86c7e909e36c37be99539e88823ee"
+      },
+      {
+        "file": "BloodImage_00270.jpg",
+        "sha256": "cf8cbd62cf2776109dca58bdc9880fbfb6c949bd92070893e9ef16e92c238892"
+      },
+      {
+        "file": "BloodImage_00311.jpg",
+        "sha256": "e16df52462116dcd76b2e4fba1df2fb2bc9b0edb7f9f1b37bd2e623d9fe4d345"
+      },
+      {
+        "file": "BloodImage_00036.jpg",
+        "sha256": "f5c57805fd7927ad03ba26ed7a3f2e632f4cc4bdcd587a1225cc43b1326344a8"
+      },
+      {
+        "file": "BloodImage_00256.jpg",
+        "sha256": "d89d5296d661feda08357ad16e26b54c6e72b55e91c7f81874a703cca8cdb9fd"
+      },
+      {
+        "file": "BloodImage_00062.jpg",
+        "sha256": "a058418ab6b89ffa6cf31feb8cc95bfcf590fcd2da6fb56521d1a3a0270cc86b"
+      },
+      {
+        "file": "BloodImage_00179.jpg",
+        "sha256": "97ad9f5c921398520c2f52afef77400190a883e72f431a7e8686145d4b5bd334"
+      },
+      {
+        "file": "BloodImage_00042.jpg",
+        "sha256": "e469bbecc8509d2310885cf19a9102b61e3cc0b2b602d361ba0cbe28653a55d7"
+      },
+      {
+        "file": "BloodImage_00387.jpg",
+        "sha256": "c33c70618a88b14d3f041be71c96ec4ab75132b00d83ca42a7eb9c58bd8d2ae8"
+      },
+      {
+        "file": "BloodImage_00205.jpg",
+        "sha256": "bba03e9e5fec654b58bcdc2bc61b309cb22b80756727220e1e53b69eb0fe976e"
+      },
+      {
+        "file": "BloodImage_00243.jpg",
+        "sha256": "3cba7d2e81086d3ae90766a464429ae5e964a2f92304d2156a91bb4ffad9dbd1"
+      },
+      {
+        "file": "BloodImage_00022.jpg",
+        "sha256": "935beeee10dab581cd8818acc4b0c9f94464b37521e176dbf10b34f3c6b6f8a8"
+      },
+      {
+        "file": "BloodImage_00310.jpg",
+        "sha256": "1a4ca6b96f6b588e16ed16f1e4010a529c2d08b8024a650aa14fa96d5777a45b"
+      },
+      {
+        "file": "BloodImage_00408.jpg",
+        "sha256": "ec631bf5b3529b74a3e01637546273af58716cf2a587e73d02116f51e02acc8d"
+      },
+      {
+        "file": "BloodImage_00158.jpg",
+        "sha256": "ce20eb858c485e7a81e5e6dd77a28542cfb9ff673e6a0512e9a50c3fb895a1ec"
+      },
+      {
+        "file": "BloodImage_00350.jpg",
+        "sha256": "8ae75351c9f54c38a08dc9c3488e80f9469163dfd86eb34c78107e0aa0a4a63b"
+      },
+      {
+        "file": "BloodImage_00124.jpg",
+        "sha256": "6ecb0a3285cdc6c8314af6c71fb84bf52df2864550c4cc295cbaf1712908789f"
+      },
+      {
+        "file": "BloodImage_00294.jpg",
+        "sha256": "85f8e60104a9d8127ded96a1ec1089347267e4e61641f9b313b7b204a1c6f61d"
+      },
+      {
+        "file": "BloodImage_00249.jpg",
+        "sha256": "2c57b3f92c0b435b1ea6b1f5f78b15dfe9b7adc4a28209d403a881fdbf0ef427"
+      },
+      {
+        "file": "BloodImage_00089.jpg",
+        "sha256": "ff64e4b620b6d6abb052f5182062ac2750dca085597833715c7d6217c5b63209"
+      },
+      {
+        "file": "BloodImage_00087.jpg",
+        "sha256": "3dcfa1c5c422c82581f47595527fffeba9af9a52ef9a6df70faab10226f76d74"
+      },
+      {
+        "file": "BloodImage_00214.jpg",
+        "sha256": "09b7e1820ebfcf03d23ff14011d796170baff626ba3462de0c09e394dad11dac"
+      },
+      {
+        "file": "BloodImage_00339.jpg",
+        "sha256": "cef8d5c651b54aa96e8edfc15c835c4c4989b85ea02a8481e6eb7f1979c42db0"
+      },
+      {
+        "file": "BloodImage_00271.jpg",
+        "sha256": "650588fabbfbbf5edebf934a610446828832365721f64f53d203ba9ed747eb29"
+      },
+      {
+        "file": "BloodImage_00344.jpg",
+        "sha256": "5d58a86437d223a205ade3d04f5b385ee8858697c7f79f3fbe7b88af3db3f5ed"
+      },
+      {
+        "file": "BloodImage_00003.jpg",
+        "sha256": "7e4e7625642e396d9290cca94c3a5774700c649b59e5eaca3d7c9c4e14dcb5b1"
+      },
+      {
+        "file": "BloodImage_00368.jpg",
+        "sha256": "17a108860b9627236ab073273b04bf9bee1a2a0142ca56a0c62bb207f7ab88a7"
+      },
+      {
+        "file": "BloodImage_00367.jpg",
+        "sha256": "2aa6b6553a65c391e92b703ef57318d24ff5ce729654f68f66355f43220b4e0d"
+      },
+      {
+        "file": "BloodImage_00167.jpg",
+        "sha256": "534fbace1cb647dff0f033db3a5397d33c68035df27c640295830680e510783d"
+      },
+      {
+        "file": "BloodImage_00360.jpg",
+        "sha256": "bbd0bb2f7e718e63fda8b4de950feef1f59c34f486cde28a2dd97e52dedb5721"
+      },
+      {
+        "file": "BloodImage_00071.jpg",
+        "sha256": "8e05a727b9a635dc4c6b403775890f324fc5f4c5045e2cbf2975646fe3bd8155"
+      },
+      {
+        "file": "BloodImage_00192.jpg",
+        "sha256": "7dd57f3e5e493d4d2ec03b89c7f8e38b1d61a8d29d64dfc245216ea822c5c417"
+      }
+    ],
+    "test": [
+      {
+        "file": "BloodImage_00082.jpg",
+        "sha256": "1858ab229d97fbace5bf8ad8d659108097d67615a348f4f1f1607f4084ccbca6"
+      },
+      {
+        "file": "BloodImage_00269.jpg",
+        "sha256": "7cfb9d7f4eeda7e46ce38392e33e70c05ed3221da5b9cea93902f396c62d103f"
+      },
+      {
+        "file": "BloodImage_00182.jpg",
+        "sha256": "f281a37cee743ab050a668106cb55f8dc0bb0f6d2e5997744f04bbfdad6c4486"
+      },
+      {
+        "file": "BloodImage_00170.jpg",
+        "sha256": "1c9ab7466df710b633c7a646bafea85c1074eeb9b4cf8411c7f181f87e1bef8c"
+      },
+      {
+        "file": "BloodImage_00224.jpg",
+        "sha256": "058daa073d33894886aeefd5797c99a6a857ebf9b0407099350aed25b0743ce0"
+      },
+      {
+        "file": "BloodImage_00315.jpg",
+        "sha256": "bff5a6625fdf1cb2a5d227ec233723d1e2bcd84395d1f5a8d29041632e0a268e"
+      },
+      {
+        "file": "BloodImage_00277.jpg",
+        "sha256": "e50deb4d4b5378f18ccd04817478d21ca3a1c27226c0afc31c097310e4d9246b"
+      },
+      {
+        "file": "BloodImage_00024.jpg",
+        "sha256": "8e645db6c102e735c44226d742c3ed59f5ed60ac24f829b6bf53fa345d230d4d"
+      },
+      {
+        "file": "BloodImage_00381.jpg",
+        "sha256": "397b4a4568c25dfc70bf333b2e95f506cbe10daedcee42a5db07fe4718483fb3"
+      },
+      {
+        "file": "BloodImage_00064.jpg",
+        "sha256": "b374956c14aea29a42d5de42317fc843c462fa173109209a8992d751ca74f63a"
+      },
+      {
+        "file": "BloodImage_00021.jpg",
+        "sha256": "8ce9009196b6854cbe5f75d3ccd94756d1cde072c5cb2217b56e53b1c458c9e9"
+      },
+      {
+        "file": "BloodImage_00357.jpg",
+        "sha256": "98ee3e012bfc5da6d1cc999500efc75294f5e0190a03655a43cb2b31eadb22c2"
+      },
+      {
+        "file": "BloodImage_00219.jpg",
+        "sha256": "6076f18295970b2b7344740c5b8dce758ef39c70d2b80d733eb6ffac9783eae0"
+      },
+      {
+        "file": "BloodImage_00067.jpg",
+        "sha256": "b2e55349869eeb6989020f3e1015765c4b78ac6c6537e5ae55c96ced06a8f039"
+      },
+      {
+        "file": "BloodImage_00340.jpg",
+        "sha256": "e7fe0750c765558db627248acf12881945bb7cd4b60a464d062d88632065a2bc"
+      },
+      {
+        "file": "BloodImage_00094.jpg",
+        "sha256": "86182a7156981bdb916fe35f047996c7f434885da869678df5cfcb75300b3168"
+      },
+      {
+        "file": "BloodImage_00359.jpg",
+        "sha256": "487b5e51cf36f0845747a121bd09d13d0a546bf23a9d41f1dc3cf938dda3eaa8"
+      },
+      {
+        "file": "BloodImage_00145.jpg",
+        "sha256": "fa11f1e475a1ef5838e7d799cf3dc59c26774e255a10422f368d89543b1bb4ce"
+      },
+      {
+        "file": "BloodImage_00318.jpg",
+        "sha256": "f490a98676492253b7f78f6fd371b2c3f1a7a0fc34f0e8a033fdfe6ee0c1acef"
+      },
+      {
+        "file": "BloodImage_00346.jpg",
+        "sha256": "af6701f1e22ece6a1594b1fed8ebd7fb99d84b788c6edd278fb89f6d583bdda8"
+      },
+      {
+        "file": "BloodImage_00112.jpg",
+        "sha256": "ee59c9f5aaa15ff429954fb5a89f40a70ce21028c113aaf33c04add404a92ae7"
+      },
+      {
+        "file": "BloodImage_00272.jpg",
+        "sha256": "c8e3917615462f5347c53cf67c8a0d503844bf7fc9ea52ffd51e46e46fdd2d69"
+      },
+      {
+        "file": "BloodImage_00052.jpg",
+        "sha256": "8c46792c81ff195bf7dbcd512863550c9ffc325d9342d212c59b9a6278d0606d"
+      },
+      {
+        "file": "BloodImage_00063.jpg",
+        "sha256": "d9c3bd43e41f70f3d516664d2cd8432fabede8b76752ada3b3cc93297a212fe7"
+      },
+      {
+        "file": "BloodImage_00218.jpg",
+        "sha256": "654d258361bbb78ce7e703456555653f423be338878d7d0173b2c98118766557"
+      },
+      {
+        "file": "BloodImage_00199.jpg",
+        "sha256": "3c15b70d0ddf4b3297de2135d84cbdb48fca067199c45b91e3954ec7c9906300"
+      },
+      {
+        "file": "BloodImage_00392.jpg",
+        "sha256": "04177dc66cc8f4bcfa8fb81afc29daf3f724c073d200e031c11b151f346bd121"
+      },
+      {
+        "file": "BloodImage_00356.jpg",
+        "sha256": "ca0c3aaf716b42a7db2fc0cd2266bb8a6b54c732c1dc12fc4d839f36d2a4e310"
+      },
+      {
+        "file": "BloodImage_00302.jpg",
+        "sha256": "ff6a3ddfc82bd7c518435a61ddbeb8bb6c25a87d793df3a4a32adc9e113af9b9"
+      },
+      {
+        "file": "BloodImage_00239.jpg",
+        "sha256": "a1e85197696f2af5a21ee38b4f79cbafa0d18d625dccb380ff0a1789af1562af"
+      },
+      {
+        "file": "BloodImage_00273.jpg",
+        "sha256": "b3dda29d788eefc9f22e9ba04ec3059fbe27d4ef6ec4a6aa22292644e9ef2ab7"
+      },
+      {
+        "file": "BloodImage_00325.jpg",
+        "sha256": "a8ee7b5c6d3eccf9347d9588eabe479d1a8fb03364e13bb569f860b3c6cb1dff"
+      },
+      {
+        "file": "BloodImage_00059.jpg",
+        "sha256": "18b6173a207d18a097124254fc58dd3560a8f2ce5878fe04b95e2980366f9919"
+      },
+      {
+        "file": "BloodImage_00341.jpg",
+        "sha256": "25e7de1492a3b10aa1948b28bba2ae1aff7ffc9a01ee1c46d74557675ec41310"
+      },
+      {
+        "file": "BloodImage_00353.jpg",
+        "sha256": "3f1ed49abc9bdb06b40d44466305426da742ad5b88ea94b39286870c2c625e17"
+      },
+      {
+        "file": "BloodImage_00304.jpg",
+        "sha256": "d9684d0f92d8d98f4f51ffe8f8b00302a145234954a60936842595cfe8b46a72"
+      },
+      {
+        "file": "BloodImage_00078.jpg",
+        "sha256": "b1e3167a169020e01d2adc140922478a7a9d66cb9ea1a1df578f823ef5df08c9"
+      },
+      {
+        "file": "BloodImage_00297.jpg",
+        "sha256": "40edc77a8a6dd8cab800f02f6b9ce2bbcf8e878f30fcadefaed5f0857c8ded6c"
+      },
+      {
+        "file": "BloodImage_00134.jpg",
+        "sha256": "f9b0dbb326e4fb95ec50a68bd16887abc891963eb8647aeb2b34b63ebf8f5d77"
+      },
+      {
+        "file": "BloodImage_00324.jpg",
+        "sha256": "2968dc3f5cb816b45799dbfda4f5abea063c9db0dd49cda914f172e854ee534a"
+      },
+      {
+        "file": "BloodImage_00222.jpg",
+        "sha256": "8282c3f753ee2d593b8b9883b797f6645084b00bc9e2c6809e7fb0c4506f7e5f"
+      },
+      {
+        "file": "BloodImage_00115.jpg",
+        "sha256": "e8a0d78a29fdb5532f36ece3f6a8a0005c3791ea4474fc5517990255e24899c3"
+      },
+      {
+        "file": "BloodImage_00206.jpg",
+        "sha256": "631289ffd417233ada26b00b46ddc8518e58ce4872ff9b6899984fd08a1d4d0d"
+      },
+      {
+        "file": "BloodImage_00375.jpg",
+        "sha256": "c7705175648d85b1c72955f05f09f3ae66674e4d802a197e0dd2be1a16c5e0c6"
+      },
+      {
+        "file": "BloodImage_00374.jpg",
+        "sha256": "767873e35dc1f8f5fca415f03b5e6eb3034c28aba7e82cc637b87f64a8effc88"
+      },
+      {
+        "file": "BloodImage_00007.jpg",
+        "sha256": "eaa22c32ebd16d31f145e33e7f4a111eda8876ccd5ef348574b3902462184246"
+      },
+      {
+        "file": "BloodImage_00395.jpg",
+        "sha256": "035808353aed9381e01248c1b15e3375b96924c1c4ae2bf5979aea2bf736275a"
+      },
+      {
+        "file": "BloodImage_00074.jpg",
+        "sha256": "67c09307d1d4251c0bab9f863a71b181ebf2c1bff91c1428d2af915522770350"
+      },
+      {
+        "file": "BloodImage_00148.jpg",
+        "sha256": "5c1871c7c4d12ee13d5a95e0e270c7300272571bf23857d0ab72863ee2a5589e"
+      },
+      {
+        "file": "BloodImage_00086.jpg",
+        "sha256": "831e2a3342d012ce70b994f334e121451ed6154ef1d70d3b12f2f1d22833dfae"
+      },
+      {
+        "file": "BloodImage_00140.jpg",
+        "sha256": "176eb65d87b5a087b21257983d8b2509cbd26f566b484272de71f06a05d7e632"
+      },
+      {
+        "file": "BloodImage_00354.jpg",
+        "sha256": "7bbd57086ab65c9061adc3ac28ea2d8fdaf47979eec1dc6ef74cd6f9bbadee59"
+      },
+      {
+        "file": "BloodImage_00031.jpg",
+        "sha256": "671c4700c6d924c8d016d3bc1600b3f595fb083586d8e4db95eba3c7a48e37a1"
+      },
+      {
+        "file": "BloodImage_00215.jpg",
+        "sha256": "abe74470d69004e0aae964c081e249c050d127f039cc1ecb5d8eb1cce52956a1"
+      },
+      {
+        "file": "BloodImage_00326.jpg",
+        "sha256": "954ac1cb9b65415222b358566fb08406cba8bc0deba3898ee9df6cb8627864ae"
+      },
+      {
+        "file": "BloodImage_00106.jpg",
+        "sha256": "d38190c8d5a460caf1e3012ee5facde7a6d6a0dc7374f9c9292ac4b021455c5d"
+      }
+    ]
+  }
+}
