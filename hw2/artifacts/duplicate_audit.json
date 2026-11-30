@@ -1,0 +1,78 @@
+{
+  "method": "64-bit horizontal dHash, grayscale resize 9x8",
+  "min_cross_split_distance": 14,
+  "pairs_with_distance_at_most_4": 0,
+  "closest_pairs": [
+    [
+      14,
+      "train",
+      "BloodImage_00100.jpg",
+      "test",
+      "BloodImage_00074.jpg"
+    ],
+    [
+      14,
+      "train",
+      "BloodImage_00312.jpg",
+      "val",
+      "BloodImage_00036.jpg"
+    ],
+    [
+      15,
+      "train",
+      "BloodImage_00035.jpg",
+      "val",
+      "BloodImage_00350.jpg"
+    ],
+    [
+      15,
+      "train",
+      "BloodImage_00108.jpg",
+      "test",
+      "BloodImage_00302.jpg"
+    ],
+    [
+      15,
+      "train",
+      "BloodImage_00290.jpg",
+      "test",
+      "BloodImage_00395.jpg"
+    ],
+    [
+      15,
+      "val",
+      "BloodImage_00407.jpg",
+      "test",
+      "BloodImage_00052.jpg"
+    ],
+    [
+      16,
+      "train",
+      "BloodImage_00039.jpg",
+      "test",
+      "BloodImage_00199.jpg"
+    ],
+    [
+      16,
+      "train",
+      "BloodImage_00041.jpg",
+      "val",
+      "BloodImage_00360.jpg"
+    ],
+    [
+      16,
+      "train",
+      "BloodImage_00070.jpg",
+      "test",
+      "BloodImage_00218.jpg"
+    ],
+    [
+      16,
+      "train",
+      "BloodImage_00083.jpg",
+      "test",
+      "BloodImage_00359.jpg"
+    ]
+  ],
+  "limitation": "Heuristic screening only; does not establish patient independence."
+}

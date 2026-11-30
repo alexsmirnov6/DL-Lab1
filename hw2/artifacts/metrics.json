@@ -1,0 +1,241 @@
+{
+  "track": "cv",
+  "model": "yolo26n.pt",
+  "revision": "ultralytics==8.4.208; sha256=9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+  "dataset": "BCCD; https://github.com/Shenggan/BCCD_Dataset; MIT; commit=d272fb14cdff6e473fafeeeba32aba5f560e9e43",
+  "classes": [
+    "RBC",
+    "WBC",
+    "Platelets"
+  ],
+  "n_train": 254,
+  "n_val": 54,
+  "n_test": 56,
+  "params_total": 2572280,
+  "baseline": {
+    "split": "test",
+    "coco_map50": 0.0,
+    "heuristic_map50": 0.29706993174694224,
+    "heuristic_ap50_per_class": {
+      "RBC": 0.0,
+      "WBC": 0.8809368900455434,
+      "Platelets": 0.010272905195283306
+    }
+  },
+  "final": {
+    "map50": 0.9380408093333266,
+    "map50_95": 0.6524302743632684,
+    "precision": 0.8624185349037381,
+    "recall": 0.9321598664490796,
+    "per_class": {
+      "RBC": {
+        "precision": 0.788801273922452,
+        "recall": 0.8726708074534162,
+        "map50": 0.9202526849676026,
+        "map50_95": 0.6658534245153241
+      },
+      "WBC": {
+        "precision": 0.9908031403648053,
+        "recall": 1.0,
+        "map50": 0.995,
+        "map50_95": 0.7787078112110083
+      },
+      "Platelets": {
+        "precision": 0.8076511904239572,
+        "recall": 0.9238087918938226,
+        "map50": 0.8988697430323769,
+        "map50_95": 0.5127295873634721
+      }
+    },
+    "manual_map50": 0.9211204956906417
+  },
+  "ablation": {
+    "change": "freeze backbone",
+    "values": [
+      0,
+      11
+    ],
+    "full": {
+      "map50": 0.9394876686542389,
+      "map50_95": 0.650261161383858,
+      "precision": 0.8700751093001258,
+      "recall": 0.9106168439766252,
+      "per_class": {
+        "RBC": {
+          "precision": 0.7439566191883671,
+          "recall": 0.8315657593437631,
+          "map50": 0.8674229437307562,
+          "map50_95": 0.6229646296646684
+        },
+        "WBC": {
+          "precision": 0.99214285025826,
+          "recall": 1.0,
+          "map50": 0.995,
+          "map50_95": 0.8122636785489972
+        },
+        "Platelets": {
+          "precision": 0.8741258584537501,
+          "recall": 0.9002847725861125,
+          "map50": 0.9560400622319609,
+          "map50_95": 0.5155551759379087
+        }
+      },
+      "seconds": 181.5004542999959
+    },
+    "frozen": {
+      "map50": 0.9340832176461357,
+      "map50_95": 0.6192264357486366,
+      "precision": 0.8667311439709383,
+      "recall": 0.8930819389808535,
+      "per_class": {
+        "RBC": {
+          "precision": 0.7493900830987595,
+          "recall": 0.7903569280536716,
+          "map50": 0.8525752884012172,
+          "map50_95": 0.5871847810283564
+        },
+        "WBC": {
+          "precision": 0.9846643290557748,
+          "recall": 1.0,
+          "map50": 0.995,
+          "map50_95": 0.7658284382802051
+        },
+        "Platelets": {
+          "precision": 0.8661390197582806,
+          "recall": 0.8888888888888888,
+          "map50": 0.9546743645371902,
+          "map50_95": 0.5046660879373488
+        }
+      },
+      "seconds": 156.56559669999842
+    }
+  },
+  "errors": {
+    "tp": 677,
+    "class": 0,
+    "localization": 33,
+    "background": 608,
+    "missed": 21
+  },
+  "device": "NVIDIA GeForce RTX 5090",
+  "train_time_sec": 181.5004542999959,
+  "fast_mode": false,
+  "train_args": {
+    "epochs": 60,
+    "imgsz": 640,
+    "batch": 16,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "lrf": 0.01,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 3,
+    "patience": 20,
+    "seed": 0,
+    "deterministic": true,
+    "hsv_h": 0.015,
+    "hsv_s": 0.3,
+    "hsv_v": 0.3,
+    "degrees": 15,
+    "translate": 0.1,
+    "scale": 0.3,
+    "flipud": 0.5,
+    "fliplr": 0.5,
+    "mosaic": 0.5,
+    "close_mosaic": 10,
+    "mixup": 0,
+    "amp": true,
+    "plots": true,
+    "save": true
+  },
+  "run_times": {
+    "heuristic": 0.5731585999965318,
+    "train": 181.5004542999959
+  },
+  "validation": {
+    "map50": 0.9394876686542389,
+    "map50_95": 0.650261161383858,
+    "precision": 0.8700751093001258,
+    "recall": 0.9106168439766252,
+    "per_class": {
+      "RBC": {
+        "precision": 0.7439566191883671,
+        "recall": 0.8315657593437631,
+        "map50": 0.8674229437307562,
+        "map50_95": 0.6229646296646684
+      },
+      "WBC": {
+        "precision": 0.99214285025826,
+        "recall": 1.0,
+        "map50": 0.995,
+        "map50_95": 0.8122636785489972
+      },
+      "Platelets": {
+        "precision": 0.8741258584537501,
+        "recall": 0.9002847725861125,
+        "map50": 0.9560400622319609,
+        "map50_95": 0.5155551759379087
+      }
+    }
+  },
+  "errors_per_class": {
+    "RBC": {
+      "tp": 568,
+      "class": 0,
+      "localization": 33,
+      "background": 592,
+      "missed": 20
+    },
+    "WBC": {
+      "tp": 56,
+      "class": 0,
+      "localization": 0,
+      "background": 0,
+      "missed": 0
+    },
+    "Platelets": {
+      "tp": 53,
+      "class": 0,
+      "localization": 0,
+      "background": 16,
+      "missed": 1
+    }
+  },
+  "dataset_stats": {
+    "train": {
+      "images": 254,
+      "objects": 3432,
+      "per_class": {
+        "RBC": 2917,
+        "WBC": 258,
+        "Platelets": 257
+      }
+    },
+    "val": {
+      "images": 54,
+      "objects": 704,
+      "per_class": {
+        "RBC": 594,
+        "WBC": 56,
+        "Platelets": 54
+      }
+    },
+    "test": {
+      "images": 56,
+      "objects": 752,
+      "per_class": {
+        "RBC": 644,
+        "WBC": 58,
+        "Platelets": 50
+      }
+    }
+  },
+  "model_info": {
+    "ultralytics": "8.4.208",
+    "weights": "yolo26n.pt",
+    "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+    "size_mb": 5.544453,
+    "params": 2572280,
+    "n_classes_coco": 80,
+    "latency_ms": 5.3589549992466345
+  }
+}
