@@ -1,0 +1,13 @@
+scenario,metric,false_alarm_rate,detection_rate,median_delay
+component_swap,cosine,0.2,0.75,29.0
+component_swap,mmd,0.2,0.9,39.0
+component_swap,swd,0.15,0.9,49.0
+mean_shift,cosine,0.2,0.9,29.0
+mean_shift,mmd,0.2,1.0,29.0
+mean_shift,swd,0.15,0.95,39.0
+stationary,cosine,0.25,0.0,
+stationary,mmd,0.3,0.0,
+stationary,swd,0.25,0.0,
+variance_change,cosine,0.2,0.7,89.0
+variance_change,mmd,0.2,0.95,29.0
+variance_change,swd,0.15,1.0,29.0
