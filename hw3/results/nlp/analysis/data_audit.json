@@ -1,0 +1,141 @@
+{
+  "train": {
+    "rows": 11514,
+    "unique_ids": 11514,
+    "unique_texts": 11002,
+    "class_counts": {
+      "calendar": 1688,
+      "play": 1377,
+      "qa": 1183,
+      "email": 953,
+      "iot": 769,
+      "general": 652,
+      "weather": 573,
+      "transport": 571,
+      "lists": 539,
+      "news": 503,
+      "recommendation": 433,
+      "datetime": 402,
+      "social": 391,
+      "alarm": 390,
+      "music": 332,
+      "audio": 290,
+      "takeaway": 257,
+      "cooking": 211
+    },
+    "token_length_mean": 9.216692721903769,
+    "token_length_max": 40,
+    "truncated_at_64": 0,
+    "fingerprint": "91f60a96d87339c9"
+  },
+  "test": {
+    "rows": 2974,
+    "unique_ids": 2974,
+    "unique_texts": 2913,
+    "class_counts": {
+      "calendar": 402,
+      "play": 387,
+      "qa": 288,
+      "email": 271,
+      "iot": 220,
+      "general": 189,
+      "weather": 156,
+      "lists": 142,
+      "news": 124,
+      "transport": 124,
+      "social": 106,
+      "datetime": 103,
+      "alarm": 96,
+      "recommendation": 94,
+      "music": 81,
+      "cooking": 72,
+      "audio": 62,
+      "takeaway": 57
+    },
+    "token_length_mean": 9.156691324815064,
+    "token_length_max": 62,
+    "truncated_at_64": 0,
+    "fingerprint": "4e01b60c10c042bc"
+  },
+  "validation": {
+    "rows": 2033,
+    "unique_ids": 2033,
+    "unique_texts": 2002,
+    "class_counts": {
+      "calendar": 280,
+      "play": 260,
+      "qa": 214,
+      "email": 157,
+      "weather": 126,
+      "general": 122,
+      "iot": 118,
+      "lists": 112,
+      "transport": 110,
+      "news": 82,
+      "datetime": 73,
+      "recommendation": 69,
+      "social": 68,
+      "alarm": 64,
+      "music": 56,
+      "takeaway": 44,
+      "cooking": 43,
+      "audio": 35
+    },
+    "token_length_mean": 9.158878504672897,
+    "token_length_max": 32,
+    "truncated_at_64": 0,
+    "fingerprint": "e28f0163cd661f4f"
+  },
+  "train_validation_overlap": {
+    "ids": 0,
+    "exact_texts": 128,
+    "normalized_texts": 128
+  },
+  "train_test_overlap": {
+    "ids": 0,
+    "exact_texts": 167,
+    "normalized_texts": 167
+  },
+  "validation_test_overlap": {
+    "ids": 0,
+    "exact_texts": 50,
+    "normalized_texts": 50
+  },
+  "majority_baseline": {
+    "class": "calendar",
+    "test_accuracy": 0.1351714862138534
+  },
+  "bootstrap_95_percent_intervals": {
+    "scratch": [
+      0.8234700739744452,
+      0.8493611297915266
+    ],
+    "frozen": [
+      0.8207800941492939,
+      0.8473436449226631
+    ],
+    "finetune": [
+      0.8839946200403497,
+      0.9065232010759919
+    ],
+    "frozen_cls": [
+      0.8325487558843309,
+      0.8591123066577001
+    ],
+    "finetune_minus_frozen": [
+      0.05010087424344317,
+      0.0726294552790854
+    ]
+  },
+  "bootstrap_note": "Resampling test examples, 2000 repetitions; not variation across training seeds.",
+  "environment": {
+    "python": "3.14.3",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.22.2",
+    "datasets": "5.1.0",
+    "numpy": "2.4.2",
+    "matplotlib": "3.11.1",
+    "scikit-learn": "1.9.1"
+  }
+}
